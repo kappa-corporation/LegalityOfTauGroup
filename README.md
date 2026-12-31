@@ -13,5 +13,7 @@
 
 - Top grade products of AI and automation and robotics attract 10 percent upfront payout for 10 year projections, anything which has revenue beyond 1 M USD annual will need 10 years profit projections paid 10 percent upfront. It will not get any options for negotiations ever, under any circumstances. It is out of domain of future profit or losses or any circumstances possible.
 
+**Every work done by Tau group from it's inception is proprietorship and legacy of Tau group, will always own economic output and legacy as well, thenceforth.**
 
 **Tau Group Will**
+**&tau; group. Since 2016.**
